@@ -44,15 +44,24 @@ read `references/STYLE_GUIDE.md` before designing anything non-trivial.
    lines under titles, shadows, extra gradients or WordArt.
 
 ## Moving an existing deck onto the theme
-Apply the layout to each slide (`slide.slide_layout` cannot be reassigned in python-pptx; rebuild the slide on the
-right layout and copy its content), remove hand-made title bars/footers, and replace typed hex colours
-(e.g. 1F2452, 2F3470, DC1F30) with the palette in the guide.
+Run the bundled converter (python-pptx, 3.11; `rsvg-convert` is needed only for SVG-only pictures):
+
+    python -I scripts/apply_theme.py OLD.pptx assets/HeDS_theme_2026.pptx NEW.pptx
+
+It rebuilds each slide on a HeDS layout (title text box -> title placeholder), drops old top strips, footer
+rules and page numbers, moves content clear of the band/footer (scaling down only if needed), maps old hex
+colours and fonts to the theme, and copies notes. It never edits wording, and it prints the runs still under
+14 pt, which need a human decision. Slide 1 of the old deck is split into a title slide plus a content slide.
+The script gives every copied shape a unique id and registers the notes master; without both, PowerPoint
+shows a repair prompt.
 
 ## QA
 Render to PDF (`soffice --headless --convert-to pdf`, then `pdftoppm -r 90 -png`) and look at every slide: title on one
 line, nothing under 14 pt, >= 0.3 in between content and footer, text on fills >= 4.5:1
 (`color-palette-guide/scripts/check_palette.py --contrast FG BG`), no leftover prompt text.
-Also open once in PowerPoint if available; LibreOffice is more forgiving about theme XML.
+Also open once in PowerPoint if available; LibreOffice is more forgiving about theme XML. If PowerPoint offers to repair
+the file, check the theme afterwards (Design > Variants > Fonts should show Arial): a repair can silently swap the HeDS theme
+for the stock Office theme (Aptos, default colours). Fix by restoring `ppt/theme/theme1.xml` from `assets/HeDS_theme_2026.pptx`.
 
 ## Notes
 - The theme is 16:9 (13.333 x 7.5 in). The older `HeDS_slide_template` (16:10, stock Aptos) is superseded.
