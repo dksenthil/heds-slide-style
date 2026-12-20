@@ -1,6 +1,6 @@
 ---
 name: heds-slide-style
-description: HeDS presentation theme and style guide (16:9, Arial, navy title band, D2R/HeDS/McGill footer, predefined layouts and callout boxes). Use this skill whenever creating, editing, restyling or reviewing a HeDS slide deck or any .pptx/.potx for the HeDS group, building a slide from a figure or diagram for a HeDS talk, or when the user mentions "HeDS slides", "HeDS template", "slide style", "theme", "title band", "takeaway box" or asks to make a presentation consistent. Also use it when a deck has mixed fonts, colours or title positions that should be unified. It overrides generic slide-design advice (palette, font pairing) from other skills, because the HeDS theme is fixed.
+description: HeDS presentation theme and style guide (16:9, Arial, plain navy title band (no arc), D2R/HeDS/McGill footer, predefined layouts and callout boxes). Use this skill whenever creating, editing, restyling or reviewing a HeDS slide deck or any .pptx/.potx for the HeDS group, building a slide from a figure or diagram for a HeDS talk, or when the user mentions "HeDS slides", "HeDS template", "slide style", "theme", "title band", "takeaway box" or asks to make a presentation consistent. Also use it when a deck has mixed fonts, colours or title positions that should be unified. It overrides generic slide-design advice (palette, font pairing) from other skills, because the HeDS theme is fixed.
 ---
 
 # heds-slide-style
@@ -40,7 +40,7 @@ read `references/STYLE_GUIDE.md` before designing anything non-trivial.
    style id to `{8A4B1D3E-5C2F-4E7A-9B61-4D2E7F0A1C53}` ("HeDS Table").
 5. Figures: Arial, min 14 pt, series colours from the project's `colors.yaml` (see `color-palette-guide`),
    300 dpi at the size shown. Do not use the theme palette for sample/group colours.
-6. Never move or restyle the title band, arc, logos or slide number; they live on the master. Do not add accent
+6. Never move or restyle the title band, logos or slide number; they live on the master. Do not add accent
    lines under titles, shadows, extra gradients or WordArt.
 
 ## Moving an existing deck onto the theme

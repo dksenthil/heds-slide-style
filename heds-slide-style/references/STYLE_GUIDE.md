@@ -4,7 +4,7 @@ One theme for every HeDS presentation. Open `HeDS_theme_2026.potx` (File > New f
 pick a layout. Do not restyle by hand: if something needs changing, change it in the theme/master so
 every deck stays identical. `HeDS_theme_demo.pptx` shows every layout and component.
 
-Derived from: the HeDS LaTeX-style reference slide (navy band, light-blue boxes, red accent),
+Derived from: the HeDS LaTeX-style reference slide (navy band, light-blue boxes, red accent; the decorative arc was dropped),
 `SOP_final_backup.pptx` (callout cards, takeaway bars, tables), and Crameri et al. 2020 for colour use.
 
 ## 1. Canvas
@@ -86,7 +86,7 @@ Never move or resize a title or footer element; use a different layout instead.
 - **Figures:** Arial, min 14 pt, no top/right spines, series colours from `colors.yaml`, export at 300 dpi at the size shown.
 
 ## 6. Logos
-D2R, HeDS and McGill sit in the footer; the HeDS arc sits in the title band. They come from the master.
+D2R, HeDS and McGill sit in the footer and come from the master. The title band is plain navy: no arc or ring graphic.
 McGill is a 230 px raster, so keep it at the master size; a vector or larger copy would sharpen it.
 
 ## 7. Checklist before sharing
